@@ -40,7 +40,7 @@
     "url": "git+https://github.com/waji200/whosees.git"
   },
   "bugs": "https://github.com/waji200/whosees/issues",
-  "homepage": "https://github.com/waji200/whosees#readme",
+  "homepage": "https://waji200.github.io/whosees/",
   "dependencies": {
     "@electric-sql/pglite": "^0.6.4"
   },
