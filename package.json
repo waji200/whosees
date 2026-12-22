@@ -19,7 +19,7 @@
     "node": ">=20.11"
   },
   "scripts": {
-    "test": "node --test \"test/*.test.js\"",
+    "test": "node --test test/*.test.js",
     "typecheck": "tsc -p tsconfig.json",
     "site": "vite",
     "build:site": "vite build"
