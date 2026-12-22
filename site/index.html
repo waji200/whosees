@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>whosees: what can each user see in your Supabase app?</title>
+  <meta name="description" content="Paste your Supabase schema and policies. A real Postgres in this tab tries everything as a stranger and as three users, and shows who can read, change and delete each row.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23182234'/><circle cx='16' cy='16' r='7' fill='none' stroke='%23fff' stroke-width='3'/><circle cx='16' cy='16' r='2.5' fill='%23ff6a3d'/></svg>">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <h1>whosees</h1>
+    <p>Paste your Supabase tables and policies. A real Postgres in this tab tries everything as each person. Your SQL stays here.</p>
+    <a href="https://github.com/waji200/whosees">Run it on your migrations</a>
+  </header>
+  <main>
+    <section class="code" aria-label="Your SQL">
+      <div class="bar">
+        <label>Start from <select id="example"></select></label>
+        <label title="Since 30 October 2026, new tables are out of reach until you grant access">New tables
+          <select id="grants">
+            <option value="auto">decided by your SQL</option>
+            <option value="automatic">reachable (older projects)</option>
+            <option value="explicit">need a grant (newer projects)</option>
+          </select>
+        </label>
+        <button id="share" type="button">Copy a link</button>
+      </div>
+      <div id="editor"></div>
+    </section>
+    <section class="result" aria-live="polite" aria-label="Who can do what">
+      <p id="step"></p>
+      <div id="findings"></div>
+      <div id="key"></div>
+      <div id="tables"></div>
+      <div id="skipped"></div>
+    </section>
+  </main>
+  <div id="why" popover></div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

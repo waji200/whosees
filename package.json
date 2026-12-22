@@ -1,0 +1,55 @@
+{
+  "name": "whosees",
+  "version": "0.1.0",
+  "description": "See what every user can read, change and delete in your Supabase app. It runs your migrations in a throwaway Postgres and tries.",
+  "type": "module",
+  "bin": {
+    "whosees": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json",
+    "site": "vite",
+    "build:site": "vite build"
+  },
+  "keywords": [
+    "supabase",
+    "rls",
+    "row-level-security",
+    "postgres",
+    "security",
+    "pglite",
+    "policies"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/whosees.git"
+  },
+  "bugs": "https://github.com/waji200/whosees/issues",
+  "homepage": "https://github.com/waji200/whosees#readme",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4"
+  },
+  "devDependencies": {
+    "@codemirror/lang-sql": "^6.10.0",
+    "@codemirror/theme-one-dark": "^6.1.3",
+    "@types/node": "^22.20.8",
+    "codemirror": "^6.0.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5"
+  }
+}
