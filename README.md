@@ -77,4 +77,6 @@ import { look } from 'whosees'
 const { tables, findings } = await look(await PGlite.create(), [{ name: 'schema.sql', text }])
 ```
 
+Found rows that are open to the wrong people? [Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242) to close them.
+
 MIT © Wajahat Baig
